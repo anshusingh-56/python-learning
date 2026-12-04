@@ -1,4 +1,4 @@
-# String
+# String basics 
 
 name = "Anshu Singh"
 city = "Indore"
